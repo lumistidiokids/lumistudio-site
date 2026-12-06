@@ -368,6 +368,6 @@ body{font-size:18px}
 .wchero .htitle h1{font-size:clamp(26px,7.4vw,40px)!important;line-height:1.15;margin:0}
 .wchero .htext{padding-top:2px}}
 .amzbar{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;background:#fff4dc;border:1.5px solid #f3d28a;border-radius:16px;padding:14px 20px;margin:0 0 24px;color:#1b2a5e;text-decoration:none}.amzbar em{font-style:normal;font-weight:700;color:#c4501f;white-space:nowrap}
-.salebar{background:#1e2a5e;color:#fff;text-align:center;font-size:15px;padding:9px 16px}.salebar a{color:#fff;text-decoration:none}.salebar b{color:#f6b81a;margin-left:6px;white-space:nowrap}
+.salebar{background:#1e2a5e;color:#fff;text-align:center;font-size:15px;padding:0}.salebar a{display:block;padding:9px 16px;color:#fff;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:rgba(255,255,255,.15)}.salebar b{color:#f6b81a;margin-left:6px;white-space:nowrap}
 .dlbox{background:#fff5e8;border-radius:16px;padding:20px 22px;margin:24px 0}.dlbox .btn{margin:6px 8px 6px 0}.text details.ans{margin:-12px 0 28px}.text details.ans summary{cursor:pointer;font-weight:700;color:#2f63c0}.text details.ans img{width:100%;height:auto;border-radius:14px;margin-top:12px}.text ol.games li{margin:10px 0}
 .text figure{margin:28px 0}.text figure img{width:100%;height:auto;border-radius:14px;display:block}
